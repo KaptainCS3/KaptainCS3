@@ -1,4 +1,4 @@
-
+<!-- 
 <h1 style = "text-align: center;"> Hi there 👋 I'm Leonard Appelgryn.</h1>
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/KaptainCS3/platane/output/github-contribution-grid-snake.svg#gh-light-mode-only)
@@ -55,4 +55,4 @@
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KaptainCS3&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-
+ -->
